@@ -1,3 +1,48 @@
+.carousel-slide {
+    min-height: 28rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-position: center;
+    background-size: cover;
+}
+
+.carousel-slide-one {
+    background: linear-gradient(135deg, #0d6efd, #6610f2);
+}
+
+.carousel-slide-two {
+    background: linear-gradient(135deg, #198754, #20c997);
+}
+
+.carousel-slide-three {
+    background: linear-gradient(135deg, #212529, #495057);
+}
+
+.carousel-slide-four {
+    background: linear-gradient(135deg, #fd7e14, #dc3545);
+}
+
+.carousel-slide-five {
+    background: linear-gradient(135deg, #0dcaf0, #0d6efd);
+}
+
+.carousel-caption {
+    position: static;
+    max-width: 48rem;
+    padding: 2rem;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
+}
+
+.carousel-caption h2 {
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    font-weight: 700;
+}
+
+.carousel-caption p {
+    font-size: clamp(1rem, 2vw, 1.25rem);
+}
+
 .hero-section {
     min-height: calc(100vh - 56px);
     display: flex;
